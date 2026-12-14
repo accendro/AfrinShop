@@ -3,7 +3,18 @@
     "id": "Banner_141226_2316_A0L",
     "in_stock": true,
     "name": "Provided1st",
+    "price": "",
+    "original_price": "",
+    "sold": "",
+    "show_sold": false,
     "type": "Banner",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp"
+    "sub_type": "",
+    "tags": "",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797268571544_i8p2.webp",
+    "description": "",
+    "colors": "",
+    "sizes": "",
+    "delivery_days": "",
+    "keywords": ""
   }
 ]

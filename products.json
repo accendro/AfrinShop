@@ -43,6 +43,24 @@
     "delivery_days": ""
   },
   {
+    "id": "PRAH_171226_1848_UPC",
+    "in_stock": true,
+    "name": "Premium Hoodie - Orange",
+    "price": 2150,
+    "original_price": "",
+    "sold": "",
+    "show_sold": "TRUE",
+    "type": "",
+    "sub_type": "Hoodie",
+    "tags": "",
+    "keywords": "",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797511275520_31e4.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797511279128_jd52.webp",
+    "description": "Size:&nbsp;\nM&nbsp;L XL&nbsp;\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30",
+    "colors": "",
+    "sizes": "M, L, XL",
+    "delivery_days": ""
+  },
+  {
     "id": "COAC_171226_1815_RQ5",
     "in_stock": true,
     "name": "Combo - Ralph Lauren + Bhootcut",
@@ -90,7 +108,7 @@
     "sub_type": "Hoodie",
     "tags": "",
     "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501058937_nkj0.webp",
+    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501058937_nkj0.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797514865487_akk3.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797514878007_x5xh.webp",
     "description": "প্রিমিয়াম কোয়ালিটির  হুডি কালেকশন।\nফেব্রিক্সঃ ১০০% কটন ওয়ান সাইড ব্রাশ।\nকোয়ালিটিঃ ৩৫০ GSM ফেব্রিক্সঃ।\nইউজেবল ফর মেল এন্ড ফিমেল।\nসাইজ মেজারমেন্ট দেখে অর্ডার প্লেস করুন\n\nHoodie SIZE&nbsp;\nS - Length: 26\", Width: 38\"\nM -  Length: 27\", Width: 40\"\nL- Length: 28\", Width: 42\"\nXL-Lenght: 29\", Width: 44\"\nXXL-Lenght: 30\", Width: 46\"\n3XL-Lenght: 31\", Width: 48\"",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501058937_nkj0.webp",
     "sizes": "S, M, L, XL, XXL, 3XXL",
@@ -291,24 +309,6 @@
     "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501190424_zomq.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501094911_xuw0.webp",
     "description": "Gents Hoodie for Winter\n\n**Main Material: **Cotton\n**Fabrics: **Cotton\nPremium Quality\n**Fabrication: **320(+-)GSM\n**Sleeve: **Full Sleeve\n100% Export Quality Sewing\n\nSize- M, L, XL\n**M** - Chest 38 Length 28\n**L** - Chest: 40 Length 29&nbsp;\n**XL** - Chest 42 Length 30&nbsp;",
     "colors": "Black|https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797501094911_xuw0.webp",
-    "sizes": "M, L, XL",
-    "delivery_days": ""
-  },
-  {
-    "id": "PRAH_171226_1848_UPC",
-    "in_stock": true,
-    "name": "Premium Hoodie - Orange",
-    "price": 2150,
-    "original_price": "",
-    "sold": "",
-    "show_sold": "TRUE",
-    "type": "",
-    "sub_type": "Hoodie",
-    "tags": "",
-    "keywords": "",
-    "images": "https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797511275520_31e4.webp,https://cdn.jsdelivr.net/gh/accendro/AfrinShop@main/Images/products/img_1797511279128_jd52.webp",
-    "description": "Size:&nbsp;\nM&nbsp;L XL&nbsp;\nSize | Chest | Length\n\nM | 40 | 28\n\nL | 42 | 29\n\nXL | 44 | 30",
-    "colors": "",
     "sizes": "M, L, XL",
     "delivery_days": ""
   }
